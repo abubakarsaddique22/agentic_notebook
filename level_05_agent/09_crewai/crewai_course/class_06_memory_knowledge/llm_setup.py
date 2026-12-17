@@ -44,7 +44,7 @@ load_dotenv()  # course root wali .env file parh lo
 EMBEDDER = {
     "provider": "ollama",
     "config": {
-        "model_name": "all-minilm:latest",
+        "model_name": "nomic-embed-text:latest",
         "url": "http://localhost:11434/api/embeddings",
     },
 }

@@ -41,3 +41,4 @@ support_router = Team(
 
 support_router.print_response("Bhai meri watch ki delivery kab tak hogi?")
 support_router.print_response("What is your return policy?")
+support_router.print_response("هل يمكنني تتبع طلبي؟")

@@ -38,7 +38,7 @@ blog_task = Task(
 )
 
 crew = Crew(agents=[blogger], tasks=[blog_task])
-
+s
 # Same crew, 2 alag inputs
 for topic in ["Python", "Docker"]:
     result = crew.kickoff(inputs={"topic": topic, "audience": "university students"})

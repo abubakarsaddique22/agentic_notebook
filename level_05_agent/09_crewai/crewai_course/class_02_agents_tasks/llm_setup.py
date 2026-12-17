@@ -44,7 +44,7 @@ EMBEDDER = {"provider": "onnx"}
 
 def get_llm(temperature: float = 0.3) -> LLM:
     """.env ke LLM_PROVIDER ke hisaab se LLM object return karta hai."""
-    provider = (os.getenv("LLM_PROVIDER") or "ollama").strip().lower()
+    provider = (os.getenv("LLM_PROVIDER") or "groq").strip().lower()
 
     if provider == "ollama":
         # Ollama app chalu honi chahiye (system tray mein icon).

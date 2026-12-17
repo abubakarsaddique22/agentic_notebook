@@ -40,7 +40,7 @@ def get_model():
     if provider == "ollama":
         from agno.models.ollama import Ollama
         return Ollama(
-            id=os.getenv("OLLAMA_MODEL", "llama3.2"),
+            id=os.getenv("OLLAMA_MODEL", "gpt-oss:20b-cloud"),
             host=os.getenv("OLLAMA_URL", "http://localhost:11434"),
         )
 

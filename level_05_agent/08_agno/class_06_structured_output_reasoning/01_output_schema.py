@@ -35,6 +35,7 @@ agent = Agent(
     model=get_model(),
     description="You create product listings for an e-commerce store.",
     output_schema=ProductListing,          # <-- structured output
+    use_json_mode=True,
 )
 
 result = agent.run("Black leather chronograph watch, 6800 PKR, water resistant, 4 pieces available.")
